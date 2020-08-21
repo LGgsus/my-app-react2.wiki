@@ -1,1 +1,1 @@
-Welcome to the my-app-react2   https://mathjaq.milaulas.com
+Bienvenido a mi sitio para aprender matemáticas a todo nivel https://mathjaq.milaulas.com
